@@ -24,6 +24,9 @@ const int IN4 = 3;
 
 unsigned long lastSignal;
 
+void stopMotors();
+void driveMotor(int speed, int enablePin, int pin1, int pin2);
+
 void setup() {
   Serial.begin(9600);
 
@@ -35,6 +38,7 @@ void setup() {
   pinMode(IN3, OUTPUT);
   pinMode(IN4, OUTPUT);
 
+  
   stopMotors();
 
   radio.begin();
